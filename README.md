@@ -35,6 +35,15 @@ Question 3: Yield Curve Inversions: Calculate the 10Year – 2Year spread using 
 
 Results (Answers to the Questions): (sub-task-6)
 
+Question 1:
+
+Question 2: 
+
+Question 3, Inversions:
+
+From 2020-25, the yield curve was inverted on 541 of 1500 observed days, across 4 inversion periods. The longest lasted 537 observation days, from July 6 2022 to August 26 2024. The minimum spread was −1.08 percentage points.
+
+In concusion, yield curve inversions were concentrated in 2022–24, with one prolonged inversion accounting for pretty much all inverted days.
 
 Conclusions: (sub-task-7)
 
