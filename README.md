@@ -9,7 +9,7 @@ Objective and Motivation: (sub-task-2)
 Objective: Analyze U.S. Treasury yield curve behavior using Python and statistical methods to investigate volatility, inversions, predictability
 Dataset: Department of the Treasury - Interest Rate Statistics - Daily Treasury Yield Curve Rates - https://catalog.data.gov/dataset/interest-rate-statistics-daily-treasury-yield-curve-rates?from_hint=eyJxIjoiIiwic29ydCI6InJlbGV2YW5jZSJ9
 Daily Treasury Rates | U.S. Department of the Treasury - https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026
-Variables: Date and Treasury yields from 3-month to 30-year maturities.
+Variables: Date and Treasury yields from 1-month to 30-year maturities.
 
 Research Questions:
 
@@ -27,11 +27,13 @@ The Treasury yield curve represents interest rates across different maturities. 
 
 Implementation Details: (sub-task-3 and sub-task-4)
 
-Question 1: Volatility vs. Maturity: Calculate daily yield changes and standard deviations using pandas and NumPy. Use SciPy regression to compare volatility across maturities. Plot results with a bar chart and trendline.
+All scripts will use pandas to import and combine the 2 datasets. The data will then be filtered for the proper date range of 2020 to 2025. SciPy will be used for linear regression analysis and Matplotlib will be used for plotting.
 
-Question 2: Spread Predictability: Calculate the 10Year – 2Year spread and daily changes using pandas. Use SciPy regression to find R^2 and P-values. Plot results with a scatterplot and regression line.
+Question 1: Volatility vs. Maturity: Calculate daily yield changes and standard deviations using pandas and NumPy for volatility. SciPy linear regression to compare volatility across maturities. Results plotted with a bar chart and trendline for volatility across maturities and linear regression, respectively.
 
-Question 3: Yield Curve Inversions: Calculate the 10Year – 2Year spread using pandas and identify negative periods. Measure inversion frequency and duration. Plot results with a time-series graph highlighting inversions.
+Question 2: Spread Predictability: Calculate the 10Year – 2Year spread and daily changes using pandas. SciPy linear regression to find R^2 and P-values of a relationship. Results plotted with a scatterplot and regression line.
+
+Question 3: Yield Curve Inversions: Calculate the 10Year – 2Year spread using pandas and identify negative periods with a simple if less than zero loop. Measure inversion frequency and duration. Results plotted with a time-series graph highlighting inversions.
 
 Results (Answers to the Questions): (sub-task-6)
 
@@ -60,6 +62,9 @@ P-value: 0.29215073487467286
 
 <img width="2400" height="1000" alt="image" src="https://github.com/user-attachments/assets/5b740989-2420-45b6-8fbf-415203191c40" />
 
+<img width="2400" height="1000" alt="image" src="https://github.com/user-attachments/assets/be0df2b1-1de1-4032-b26f-cb3963645b4c" />
+
+
 Question 2, Spread preditability:
 
 Total observations: 1499
@@ -72,17 +77,23 @@ Correlation: -0.03112
 R^2: 0.00097
 P-value: 0.22853351070803132
 
+<img width="2400" height="1000" alt="image" src="https://github.com/user-attachments/assets/4d4dbb67-a4a4-4b6a-833d-3b4331251310" />
+
+
 Question 3, Inversions:
 
 From 2020-25, the yield curve was inverted on 541 of 1500 observed days, across 4 inversion periods. The longest lasted 537 observation days, from July 6 2022 to August 26 2024. The minimum spread was −1.08 percentage points.
 
-In concusion, yield curve inversions were concentrated in 2022–24, with one prolonged inversion accounting for pretty much all inverted days.
+<img width="2400" height="1000" alt="image" src="https://github.com/user-attachments/assets/1d6bde65-50f2-4d12-ad4c-1a888c08e9a6" />
+
+
+In conclusion, yield curve inversions were concentrated in 2022–24, with one prolonged inversion accounting for pretty much all inverted days.
 
 Conclusions: (sub-task-7)
 
 Q1: Yield volatlity was highest for intermediate maturities. The linear relationship between maturity and volatility was not statistically significant with a R^2 of 0.11005 and a P-value of 0.29215073487467286.
 
-Q2: The low R^2 of 0.00097 and the high P-value .22853351070803132 suggest that the current yield spread is not a good predictor of the next days change.
+Q2: The low R^2 of 0.00097 and the high P-value of .22853351070803132 suggest that the current yield spread is not a good predictor of the next day's change.
 
 Q3: The yield curve was inverted for 36.07% of observed days, with nearly all inverted days occurring between July 2022 and August 2024.
 
@@ -99,3 +110,5 @@ References/Source files:
 https://catalog.data.gov/dataset/interest-rate-statistics-daily-treasury-yield-curve-rates?from_hint=eyJxIjoiIiwic29ydCI6InJlbGV2YW5jZSJ9
 
 https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026
+
+Reflection: 
