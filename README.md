@@ -13,23 +13,23 @@ Variables: Date and Treasury yields from 3-month to 30-year maturities.
 
 Research Questions:
 
-How does yield volatility vary by maturity?
+Q1: How does yield volatility vary by maturity?
 
-How frequent / long were yield curve inversions from 2020 – 2025?
+Q2: Can the 10Year – 2Year spread predict future spread changes?
 
-Can the 10Year – 2Year spread predict future spread changes?
+Q3: How frequent / long were yield curve inversions from 2020 – 2025?
 
 Motivation: Apply computational and statistical methods to financial data to better understand interest rate behavior.
 
 Introduction/Context of project: 
 
-The Treasury yield curve represents interest rates across different maturities. An inversion occurs when short-term yields exceed long-term yields. This project uses the 10Year – 2Year spread to identify inversions and examine changes in interest rates.
+The Treasury yield curve represents interest rates across different maturities. An inversion occurs when short-term yields exceed long-term yields. This project uses the 10Year – 2Year spread to identify inversions and examine changes in interest rates. I was interested in this dataset because I'm a engineering and quantitative finance dual major and was interested in selecting a project that would blend both of them.
 
 Implementation Details: (sub-task-3 and sub-task-4)
 
 Question 1: Volatility vs. Maturity: Calculate daily yield changes and standard deviations using pandas and NumPy. Use SciPy regression to compare volatility across maturities. Plot results with a bar chart and trendline.
 
-Question 2: Spread Predictability: Calculate the 10Year – 2Year spread and daily changes using pandas. Use SciPy regression to find R^2 and p-values. Plot results with a scatterplot and regression line.
+Question 2: Spread Predictability: Calculate the 10Year – 2Year spread and daily changes using pandas. Use SciPy regression to find R^2 and P-values. Plot results with a scatterplot and regression line.
 
 Question 3: Yield Curve Inversions: Calculate the 10Year – 2Year spread using pandas and identify negative periods. Measure inversion frequency and duration. Plot results with a time-series graph highlighting inversions.
 
@@ -58,6 +58,8 @@ Intercept: 5.13539
 R^2: 0.11005
 P-value: 0.29215073487467286
 
+<img width="2400" height="1000" alt="image" src="https://github.com/user-attachments/assets/5b740989-2420-45b6-8fbf-415203191c40" />
+
 Question 2, Spread preditability:
 
 Total observations: 1499
@@ -80,7 +82,7 @@ Conclusions: (sub-task-7)
 
 Q1: Yield volatlity was highest for intermediate maturities. The linear relationship between maturity and volatility was not statistically significant with a R^2 of 0.11005 and a P-value of 0.29215073487467286.
 
-Q2: The low R^2 of 0.00097 and the high p-value .22853351070803132 suggest that the current yield spread is not a good predictor of the next days change.
+Q2: The low R^2 of 0.00097 and the high P-value .22853351070803132 suggest that the current yield spread is not a good predictor of the next days change.
 
 Q3: The yield curve was inverted for 36.07% of observed days, with nearly all inverted days occurring between July 2022 and August 2024.
 
