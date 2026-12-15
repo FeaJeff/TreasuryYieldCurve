@@ -111,4 +111,17 @@ https://catalog.data.gov/dataset/interest-rate-statistics-daily-treasury-yield-c
 
 https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026
 
-Reflection: 
+Reflection (sub-task-8)
+
+I enjoyed this project because it allowed me to blend my 2 majors into an enjoyable and interesting project. At first, I was a bit surprised by the weak linear relationship for questions 1 and 2 until I realized that the results made more sense than my hypothesis. I was also surprised by how long the yield curve was inverted over primarily one interval for question 3. Overall, I learned more about treasury data and how python and statistical methods can be used to analyze it and display it. If I were to redo this project, I would use a larger set of data and use the other maturities on the yield curves as well.
+
+Reproducing the Results
+
+Download this GitHub repository. Python and the following libraries are required:
+
+pandas
+NumPy
+SciPy
+Matplotlib
+
+And run the scripts Q1.py , Q2.py , and Q3.py
